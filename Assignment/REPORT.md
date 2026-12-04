@@ -1,5 +1,7 @@
 # Assignment COMP 3350 - Report
 
+GitHub Repository link: https://github.com/ashleydvss/sudoku-desktop-game
+
 ## Activity 1: Getting the System Running
 
 The environment used:
